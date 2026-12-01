@@ -128,7 +128,6 @@ void loop()
 > **Note:** The above program is written for an **ESP32** using the `WiFi.h` library. Replace the Wi-Fi credentials, MQTT broker address, and MQTT topic with the values used in the laboratory setup.
 
 # Observation
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/20924a45-ae7e-49b4-9e52-66e5695c1e69" />
 <img width="358" height="501" alt="image" src="https://github.com/user-attachments/assets/6054758d-ee4d-476e-ac37-1b61d0f31f43" />
 
 img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/7154770d-778a-425b-877e-97b5ad23d8ab" />
