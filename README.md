@@ -131,7 +131,7 @@ void loop()
 <img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/7154770d-778a-425b-877e-97b5ad23d8ab" />
 <img width="358" height="501" alt="image" src="https://github.com/user-attachments/assets/6054758d-ee4d-476e-ac37-1b61d0f31f43" />
 
-img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/7154770d-778a-425b-877e-97b5ad23d8ab" />
+
 # Result
 
 The **cloud-based device control system was successfully implemented using MQTT and Wi-Fi communication**. The device was remotely controlled by sending ON/OFF commands through the MQTT communication channel. The experiment demonstrated the use of **IoT cloud connectivity, MQTT messaging, Wi-Fi communication, and remote device control**.
